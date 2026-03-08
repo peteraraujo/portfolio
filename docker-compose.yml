@@ -1,0 +1,11 @@
+services:
+  app:
+    # Dynamically tags the image using the variables set in CMD script
+    image: ${NAME}:${VERSION}
+    build:
+      context: .
+      dockerfile: Dockerfile
+      # Passes variables from .env file into the Dockerfile as ARGs
+      args:
+        - BUILD_DATABASE_URL=${BUILD_DATABASE_URL}
+        - NEXT_PUBLIC_RECAPTCHA_SITE_KEY=${NEXT_PUBLIC_RECAPTCHA_SITE_KEY}

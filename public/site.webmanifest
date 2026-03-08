@@ -1,0 +1,14 @@
+{
+  "name": "Peter Araujo",
+  "short_name": "Peter Araujo",
+  "start_url": "/",
+  "display": "standalone",
+  "description": "Explore the software projects, background, and skills of Peter Araujo, a Software Engineer creating efficient, intuitive, and high-quality solutions through thoughtful design and engineering.",
+  "icons": [
+    {
+      "src": "/favicon/favicon.svg",
+      "type": "image/svg+xml"
+    }
+  ],
+  "scope": "/"
+}
