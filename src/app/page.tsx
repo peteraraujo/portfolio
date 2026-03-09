@@ -7,9 +7,12 @@ import generateMetadata from "@/utils/metadata/MetadataGenerator";
 import {JsonLd, SITE_PERSON, WebSiteSchema} from "@/utils/metadata/JsonLdSchemaGenerator";
 import {SITE_BASE_URL} from "@/utils/consts/Consts";
 
+// Metadata
+const PAGE_DESCRIPTION = "Explore the software projects, background, and skills of Peter Araujo, a Software Engineer creating efficient, intuitive, and high-quality solutions through thoughtful design and engineering"
+
 export const metadata: Metadata = generateMetadata({
     title: "Home",
-    description: "Explore the software projects, background, and skills of Peter Araujo, a Software Engineer creating efficient, intuitive, and high-quality solutions through thoughtful design and engineering.",
+    description: PAGE_DESCRIPTION,
     canonicalPath: HomeRoute.path,
     keywords: [
         "software engineer portfolio website",
@@ -21,6 +24,17 @@ export const metadata: Metadata = generateMetadata({
     ]
 });
 
+const schema: WebSiteSchema = {
+    '@type': 'WebSite',
+    url: SITE_BASE_URL,
+    name: 'Peter Araujo',
+    description: PAGE_DESCRIPTION,
+    publisher: SITE_PERSON,
+    inLanguage: 'en-US'
+};
+
+
+// Data
 interface SectionData {
     title: string;
     content: string;
@@ -39,14 +53,6 @@ const data: { projects: SectionData } = {
 };
 
 export default function Home() {
-    const schema: WebSiteSchema = {
-        '@type': 'WebSite',
-        url: SITE_BASE_URL,
-        name: 'Peter Araujo',
-        description: 'Explore the software projects, background, and skills of Peter Araujo, a Software Engineer creating efficient, intuitive, and high-quality solutions through thoughtful design and engineering.',
-        publisher: SITE_PERSON,
-        inLanguage: 'en-US'
-    };
 
     return (
         <>

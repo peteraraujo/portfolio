@@ -20,6 +20,11 @@ export const metadata: Metadata = generateMetadata({
     ]
 });
 
+const schema: AboutPageSchema = {
+    '@type': 'AboutPage',
+    mainEntity: SITE_PERSON
+};
+
 // Data
 const data: AboutPageData = {
     profileImage: "/images/peter_araujo_profile_image.jpg",
@@ -73,10 +78,6 @@ When I’m not coding, I like exploring new design ideas, learning about Softwar
  * Server Component that renders the About page with SEO metadata and structured data.
  */
 const AboutPage = () => {
-    const schema: AboutPageSchema = {
-        '@type': 'AboutPage',
-        mainEntity: SITE_PERSON
-    };
 
     return (
         <>

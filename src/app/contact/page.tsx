@@ -5,7 +5,6 @@ import { ContactRoute } from "@/utils/metadata/Routes";
 import { ContactPageSchema, JsonLd, SITE_PERSON } from '@/utils/metadata/JsonLdSchemaGenerator';
 
 // Metadata
-
 export const metadata: Metadata = generateMetadata({
     title: "Contact",
     description: "Get in touch with Peter Araujo. Reach out to discuss new opportunities, collaborations, or software ideas focused on design, technology, and innovation.",
@@ -20,8 +19,13 @@ export const metadata: Metadata = generateMetadata({
     ]
 })
 
-// Data
+const schema: ContactPageSchema = {
+    '@type': 'ContactPage',
+    mainEntity: SITE_PERSON
+};
 
+
+// Data
 interface ContactPageData {
     title: string;
     content: string;
@@ -38,15 +42,10 @@ Send me a message or contact me through one of my socials. I’d love to hear fr
 
 /**
  * Contact Page Component
- * 
+ *
  * Server Component that renders the Contact page with SEO metadata and structured data.
  */
 export default function ContactPageComponent() {
-
-    const schema: ContactPageSchema = {
-        '@type': 'ContactPage',
-        mainEntity: SITE_PERSON
-    };
 
     return (
         <>
