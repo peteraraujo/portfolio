@@ -2,7 +2,7 @@
 
 import React from "react";
 import { useRouter } from "next/navigation";
-import { CardItem, OverlayCard } from "@/components/CardContainer";
+import { CardItem, OverlayCard } from "@/components/containers/CardContainer";
 import {
     STYLE_HEADING_GRADIENT,
     STYLE_MAX_CONTENT_WIDTH,
@@ -42,7 +42,7 @@ interface ProjectsCoreProps {
 
 /**
  * ProjectsCore Component
- * 
+ *
  * Client component responsible for rendering the grid of project cards.
  * Handles navigation to individual project pages.
  */
@@ -59,10 +59,10 @@ const ProjectsCore = ({ data }: ProjectsCoreProps) => {
             <p className={STYLE_SUBTITLE}>{data.subtitle}</p>
             <section className={STYLE_CARD_CONTAINER}>
                 {data.items.map((card) => (
-                    <OverlayCard 
-                        key={card.id} 
-                        data={card} 
-                        onClick={() => handleCardClick(card.path)} 
+                    <OverlayCard
+                        key={card.id}
+                        data={card}
+                        onClick={() => handleCardClick(card.path)}
                     />
                 ))}
             </section>

@@ -1,7 +1,7 @@
 import React from 'react';
 import { render, screen, fireEvent, waitFor } from '@testing-library/react';
 import '@testing-library/jest-dom';
-import { ImageViewer, ImageObject } from '@/components/ImageViewer';
+import { ImageViewer, ImageObject } from '@/components/images/ImageViewer';
 
 /**
  * Test suite for ImageViewer Component
@@ -15,7 +15,7 @@ describe('ImageViewer', () => {
 
     it('should render the first image by default', () => {
         render(<ImageViewer images={mockImages} />);
-        
+
         // Check if the first image is rendered
         const img = screen.getByAltText('Image 1');
         expect(img).toBeInTheDocument();
@@ -30,7 +30,7 @@ describe('ImageViewer', () => {
         // The implementation uses MdChevronRight inside a button.
         // We can find by role 'button' and check if there are two (prev/next).
         // Or we can rely on the fact that the next button is the second one.
-        
+
         const buttons = screen.getAllByRole('button');
         // Assuming buttons are [Prev, Next] or similar order based on DOM structure.
         // In the code: Prev is first, Next is second.
@@ -91,7 +91,7 @@ describe('ImageViewer', () => {
 
     it('should open fullscreen mode when clicked', () => {
         render(<ImageViewer images={mockImages} />);
-        
+
         // Click on the image container to open fullscreen
         // The container has onClick handler passed from ImageViewer to ImageViewerCore
         // We can click on the image itself or the container.
@@ -102,7 +102,7 @@ describe('ImageViewer', () => {
         // The overlay has a specific class or structure.
         // We can check if there are now two instances of the image (one in main view, one in overlay)
         // or check for the close button which only appears in fullscreen.
-        
+
         waitFor(() => {
             const closeButtons = screen.getAllByRole('button');
             // In fullscreen, we expect a close button.

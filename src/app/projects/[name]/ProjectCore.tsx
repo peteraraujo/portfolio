@@ -1,9 +1,9 @@
 'use client'
 
 import React from "react";
-import { ImageObject, ImageViewer } from "@/components/ImageViewer";
+import { ImageObject, ImageViewer } from "@/components/images/ImageViewer";
 import renderFormattedText from "@/utils/text/TextRenderer";
-import { TabbedCard } from "@/components/TabbedCard";
+import { TabbedCard } from "@/components/containers/TabbedCard";
 import Breadcrumbs from "@/components/nav/Breadcrumbs";
 import GlowContainer from "@/components/containers/GlowContainer";
 import {
@@ -60,7 +60,7 @@ interface ProjectCoreProps {
 
 /**
  * ProjectCore Component
- * 
+ *
  * Renders the detailed view of a single project.
  * Includes an image viewer, tabbed content for details, and an expandable extra section.
  */
@@ -73,8 +73,8 @@ const ProjectCore = ({ data }: ProjectCoreProps) => {
             <section className={STYLE_COMPOSED_CARD}>
                 <ImageViewer images={data.images} className={STYLE_IMAGE_CONTAINER} />
 
-                <TabbedCard 
-                    className={STYLE_TABS_CONTAINER} 
+                <TabbedCard
+                    className={STYLE_TABS_CONTAINER}
                     data={data.content.map(c => ({
                         ...c,
                         content: renderFormattedText(c.content, {
@@ -82,7 +82,7 @@ const ProjectCore = ({ data }: ProjectCoreProps) => {
                             h2ClassName: "text-2xl font-semibold my-3 text-primary",
                             h3ClassName: "text-xl font-semibold my-2 text-primary"
                         })
-                    }))} 
+                    }))}
                 />
             </section>
 

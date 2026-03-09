@@ -7,7 +7,7 @@ import {
     ContactLinkedinIcon,
     ContactXIcon
 } from "@/components/contact/ContactIcons";
-import {PeterAraujoLogo} from "@/components/PeterAraujoLogo";
+import {PeterAraujoLogo} from "@/components/images/PeterAraujoLogo";
 import InteractiveGlowContainer from "@/components/containers/GlowContainer";
 import {HomeRoute} from "@/utils/metadata/Routes";
 import {STYLE_MAX_CONTENT_WIDTH, STYLE_SURFACE_HIGH} from "@/utils/styles/GlobalStyles";

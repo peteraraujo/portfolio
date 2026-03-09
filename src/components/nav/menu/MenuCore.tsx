@@ -5,7 +5,7 @@ import {motion, AnimatePresence} from 'framer-motion';
 import {Sun, Moon, SunMoon, Menu as MenuIcon} from 'lucide-react';
 import {usePathname} from 'next/navigation';
 import {useTheme} from '@/context/ThemeContext';
-import {PeterAraujoLogo} from "@/components/PeterAraujoLogo";
+import {PeterAraujoLogo} from "@/components/images/PeterAraujoLogo";
 import {HomeRoute, Route} from "@/utils/metadata/Routes";
 import {STYLE_MAX_CONTENT_WIDTH, STYLE_SURFACE_HIGHEST} from "@/utils/styles/GlobalStyles";
 import Link from "next/link";

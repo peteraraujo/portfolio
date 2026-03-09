@@ -1,7 +1,7 @@
 import React from 'react';
 import { render, screen, fireEvent } from '@testing-library/react';
 import '@testing-library/jest-dom';
-import { TabbedCard, TabbedCardData } from '@/components/TabbedCard';
+import { TabbedCard, TabbedCardData } from '@/components/containers/TabbedCard';
 
 /**
  * Test suite for TabbedCard Component

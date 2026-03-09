@@ -1,7 +1,7 @@
 import React from 'react';
 import { render, screen } from '@testing-library/react';
 import '@testing-library/jest-dom';
-import { PeterAraujoLogo } from '@/components/PeterAraujoLogo';
+import { PeterAraujoLogo } from '@/components/images/PeterAraujoLogo';
 
 /**
  * Test suite for PeterAraujoLogo Component

@@ -1,7 +1,7 @@
 import React from 'react';
 import { render, screen, fireEvent } from '@testing-library/react';
 import '@testing-library/jest-dom';
-import { OverlayCard, CardItem } from '@/components/CardContainer';
+import { OverlayCard, CardItem } from '@/components/containers/CardContainer';
 
 /**
  * Test suite for OverlayCard Component
