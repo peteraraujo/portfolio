@@ -24,7 +24,7 @@ const STYLE_PAGE = `
 
 const STYLE_TITLE = `
     ${STYLE_HEADING_GRADIENT}
-    text-3xl md:text-4xl font-extrabold tracking-tight mb-2 pb-2
+    text-3xl md:text-4xl font-extrabold tracking-tight mb-2 pb-2 ml-2
 `;
 
 const STYLE_COMPOSED_CARD = `flex flex-col lg:flex-row gap-6 lg:gap-8 mx-auto`;
