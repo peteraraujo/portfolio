@@ -7,7 +7,6 @@ import { CollectionPageSchema, JsonLd, SITE_PERSON } from "@/utils/metadata/Json
 import { SITE_BASE_URL } from "@/utils/consts/Consts";
 
 // Metadata
-
 export const metadata: Metadata = generateMetadata({
     title: "Projects",
     description: "Discover software projects by Peter Araujo focused on solving real-world problems through design, usability, and scalable engineering.",
@@ -32,7 +31,7 @@ interface CompleteProjectItem extends ProjectItem {
     readonly dateModified: Date;
 }
 
-// Data Fetching
+// Data
 
 async function getProjectsData(): Promise<CompleteProjectItem[]> {
     try {
