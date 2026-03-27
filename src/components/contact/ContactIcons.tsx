@@ -1,5 +1,6 @@
 import React, { memo } from "react";
-import { SiGithub, SiGoogleplay, SiX, SiLinkedin } from 'react-icons/si';
+import { SiGithub, SiGoogleplay, SiX, } from 'react-icons/si';
+import { FaLinkedin } from 'react-icons/fa';
 import { MdEmail } from 'react-icons/md';
 import {
   SOCIAL_EMAIL_URL,
@@ -61,10 +62,10 @@ export const ContactEmailIcon = memo(({ containerClassName, iconClassName = "w-1
 ));
 ContactEmailIcon.displayName = "ContactEmailIcon";
 
-export const ContactLinkedinIcon = memo(({ containerClassName, iconClassName }: ContactIconProps) => (
+export const ContactLinkedinIcon = memo(({ containerClassName, iconClassName = "w-8 h-8" }: ContactIconProps) => (
   <BaseIcon
     href={SOCIAL_LINKEDIN_URL}
-    icon={SiLinkedin}
+    icon={FaLinkedin}
     label="LinkedIn"
     containerClassName={containerClassName}
     iconClassName={iconClassName}
