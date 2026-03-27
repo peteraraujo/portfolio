@@ -104,7 +104,7 @@ export default function renderFormattedText(
         h2ClassName = "text-2xl font-semibold my-3",
         h3ClassName = "text-xl font-semibold my-2",
         aClassName = "font-semibold text-tertiary",
-        codeClassName = "px-1 py-0.5 rounded text-sm bg-gray-100 dark:bg-gray-800"
+        codeClassName = "px-1 py-0.5"
     } = options;
 
     const elements: JSX.Element[] = [];
