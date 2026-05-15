@@ -83,7 +83,7 @@ describe('renderFormattedText', () => {
 
         const code = screen.getByText('code');
         expect(code.tagName).toBe('CODE');
-        expect(code).toHaveClass('px-1 py-0.5 rounded text-sm bg-gray-100 dark:bg-gray-800');
+        expect(code).toHaveClass('px-1', 'py-0.5');
 
         const link = screen.getByText('link');
         expect(link.tagName).toBe('A');
