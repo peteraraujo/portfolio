@@ -9,7 +9,7 @@ setlocal
 
 REM Define variables
 set "NAME=peter-araujo-portfolio"
-set "VERSION=1.0.11"
+set "VERSION=1.0.12"
 
 REM Print them in required format
 echo NAME = "%NAME%"
