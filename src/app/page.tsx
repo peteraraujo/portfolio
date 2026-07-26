@@ -1,11 +1,11 @@
 import React from "react";
 import {Metadata} from "next";
 import Landing from "@/components/home/Landing";
-import {HeroBlob} from "@/components/home/HeroBlob";
-import {HomeRoute, ProjectsRoute} from "@/utils/metadata/Routes";
+import {HomeRoute} from "@/utils/metadata/Routes";
 import generateMetadata from "@/utils/metadata/MetadataGenerator";
 import {JsonLd, SITE_PERSON, WebSiteSchema} from "@/utils/metadata/JsonLdSchemaGenerator";
 import {SITE_BASE_URL} from "@/utils/consts/Consts";
+import Overview from "@/components/home/Overview";
 
 // Metadata
 const PAGE_DESCRIPTION = "Explore the software projects, background, and skills of Peter Araujo, a Software Engineer creating efficient, intuitive, and high-quality solutions through thoughtful design and engineering"
@@ -59,13 +59,14 @@ export default function Home() {
             <JsonLd schema={schema}/>
             <main>
                 <Landing/>
-                <HeroBlob
-                    title={data.projects.title}
-                    paragraph={data.projects.content}
-                    buttonText={data.projects.buttonText}
-                    buttonPath={ProjectsRoute.path}
-                    shapePosition="end"
-                />
+                {/*<HeroBlob*/}
+                {/*    title={data.projects.title}*/}
+                {/*    paragraph={data.projects.content}*/}
+                {/*    buttonText={data.projects.buttonText}*/}
+                {/*    buttonPath={ProjectsRoute.path}*/}
+                {/*    shapePosition="end"*/}
+                {/*/>*/}
+                <Overview />
             </main>
         </>
     );
