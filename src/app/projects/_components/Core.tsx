@@ -41,12 +41,12 @@ interface ProjectsCoreProps {
 }
 
 /**
- * ProjectsCore Component
+ * Core Component
  *
  * Client component responsible for rendering the grid of project cards.
  * Handles navigation to individual project pages.
  */
-const ProjectsCore = ({ data }: ProjectsCoreProps) => {
+const Core = ({ data }: ProjectsCoreProps) => {
     const router = useRouter();
 
     const handleCardClick = (path: string) => {
@@ -70,4 +70,4 @@ const ProjectsCore = ({ data }: ProjectsCoreProps) => {
     );
 };
 
-export default ProjectsCore;
+export default Core;

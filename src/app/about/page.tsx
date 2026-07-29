@@ -1,6 +1,6 @@
 import React from 'react';
 import {Metadata} from "next";
-import CoreClient, {AboutPageData} from './AboutCore';
+import CoreClient, {AboutPageData} from './_components/Core';
 import generateMetadata from "@/utils/metadata/MetadataGenerator";
 import {AboutRoute} from "@/utils/metadata/Routes";
 import {AboutPageSchema, JsonLd, SITE_PERSON} from "@/utils/metadata/JsonLdSchemaGenerator";

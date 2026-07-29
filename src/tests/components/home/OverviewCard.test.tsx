@@ -1,6 +1,6 @@
 import { render, screen } from '@testing-library/react';
 import '@testing-library/jest-dom';
-import OverviewCard from '@/components/home/OverviewCard';
+import OverviewCard from '@/app/(home)/_components/OverviewCard';
 import { FaProjectDiagram } from 'react-icons/fa';
 import { AboutRoute } from '@/utils/metadata/Routes';
 

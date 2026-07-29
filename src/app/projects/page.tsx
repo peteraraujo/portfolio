@@ -1,6 +1,6 @@
 import { Metadata } from "next";
 import prisma from '@/lib/db/Prisma';
-import ProjectsCore, { ProjectItem, ProjectsPageData } from "@/app/projects/ProjectsCore";
+import Core, { ProjectItem, ProjectsPageData } from "@/app/projects/_components/Core";
 import generateMetadata from "@/utils/metadata/MetadataGenerator";
 import { ProjectsRoute } from "@/utils/metadata/Routes";
 import { CollectionPageSchema, JsonLd, SITE_PERSON } from "@/utils/metadata/JsonLdSchemaGenerator";
@@ -142,7 +142,7 @@ export default async function ProjectPage() {
     return (
         <>
             <JsonLd schema={schema} />
-            <ProjectsCore data={data} />
+            <Core data={data} />
         </>
     );
 }

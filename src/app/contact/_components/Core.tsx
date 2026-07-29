@@ -7,7 +7,7 @@ import {
     STYLE_PAGE_MENU_PADDING,
     STYLE_SURFACE
 } from "@/utils/styles/GlobalStyles";
-import { useContactForm } from './useContactForm';
+import { useContactForm } from '../_hooks/useContactForm';
 import ContactInfo from './ContactInfo';
 
 // Styles
@@ -75,12 +75,12 @@ interface ContactPageProps {
 }
 
 /**
- * ContactPage Component
+ * Core Component
  *
  * Renders the contact form and information section.
  * Handles reCAPTCHA integration and form submission.
  */
-const ContactPage = ({ data }: ContactPageProps) => {
+const Core = ({ data }: ContactPageProps) => {
     const { formData, errors, status, serverError, handleChange, handleSubmit } = useContactForm();
     const recaptchaKey = process.env.NEXT_PUBLIC_RECAPTCHA_SITE_KEY;
 
@@ -212,4 +212,4 @@ const ContactPage = ({ data }: ContactPageProps) => {
     );
 };
 
-export default ContactPage;
+export default Core;

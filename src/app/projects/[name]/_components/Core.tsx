@@ -59,12 +59,12 @@ interface ProjectCoreProps {
 }
 
 /**
- * ProjectCore Component
+ * Core Component
  *
  * Renders the detailed view of a single project.
  * Includes an image viewer, tabbed content for details, and an expandable extra section.
  */
-const ProjectCore = ({ data }: ProjectCoreProps) => {
+const Core = ({ data }: ProjectCoreProps) => {
     return (
         <main className={STYLE_PAGE}>
             <Breadcrumbs />
@@ -104,4 +104,4 @@ const ProjectCore = ({ data }: ProjectCoreProps) => {
     );
 };
 
-export default ProjectCore;
+export default Core;

@@ -1,7 +1,7 @@
 'use client'
 
 import { useState, useCallback, ChangeEvent, FormEvent } from 'react';
-import { saveContactMessage } from './actions';
+import { saveContactMessage } from '../_actions/actions';
 
 // Types
 

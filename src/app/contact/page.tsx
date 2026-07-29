@@ -1,4 +1,4 @@
-import ContactPage from './ContactPage'
+import Core from './_components/Core'
 import { Metadata } from "next";
 import generateMetadata from "@/utils/metadata/MetadataGenerator";
 import { ContactRoute } from "@/utils/metadata/Routes";
@@ -20,7 +20,7 @@ export const metadata: Metadata = generateMetadata({
 })
 
 const schema: ContactPageSchema = {
-    '@type': 'ContactPage',
+    '@type': 'Core',
     mainEntity: SITE_PERSON
 };
 
@@ -50,7 +50,7 @@ export default function ContactPageComponent() {
     return (
         <>
             <JsonLd schema={schema} />
-            <ContactPage data={data} />
+            <Core data={data} />
         </>
     );
 }

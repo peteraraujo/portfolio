@@ -2,7 +2,7 @@
 import React from 'react';
 import { render, screen } from '@testing-library/react';
 import '@testing-library/jest-dom';
-import Landing from '@/components/home/Landing';
+import Landing from '@/app/(home)/_components/Landing';
 
 /**
  * Landing Component Test Suite

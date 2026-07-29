@@ -1,10 +1,10 @@
 import {Metadata} from "next";
-import Landing from "@/components/home/Landing";
+import Landing from "@/app/(home)/_components/Landing";
 import {HomeRoute} from "@/utils/metadata/Routes";
 import generateMetadata from "@/utils/metadata/MetadataGenerator";
 import {JsonLd, SITE_PERSON, WebSiteSchema} from "@/utils/metadata/JsonLdSchemaGenerator";
 import {SITE_BASE_URL} from "@/utils/consts/Consts";
-import Overview, { OverviewData } from "@/components/home/Overview";
+import Overview, { OverviewData } from "@/app/(home)/_components/Overview";
 
 // Metadata
 const PAGE_DESCRIPTION = "Explore the software projects, background, and skills of Peter Araujo, a Software Engineer creating efficient, intuitive, and high-quality solutions through thoughtful design and engineering"

@@ -4,7 +4,7 @@ import { cache } from "react";
 import prisma from "@/lib/db/Prisma";
 import generateCustomMetadata from "@/utils/metadata/MetadataGenerator";
 import { ProjectsRoute } from "@/utils/metadata/Routes";
-import ProjectCore, { Project, ProjectContent, ProjectImage } from "./ProjectCore";
+import Core, { Project, ProjectContent, ProjectImage } from "./_components/Core";
 import { JsonLd, SITE_PERSON, SoftwareApplicationSchema } from "@/utils/metadata/JsonLdSchemaGenerator";
 import { SITE_BASE_URL } from "@/utils/consts/Consts";
 
@@ -50,7 +50,7 @@ const getProject = cache(async (path: string): Promise<CompleteProject | null> =
 
         /**
          * Helper to safely map JSON content to ProjectContent array.
-         * 
+         *
          * Expected JSON Structure:
          * {
          *   "unique_key": { "title": "...", "content": "...", "order": 1 },
@@ -179,7 +179,7 @@ export default async function ProjectPage({
     return (
         <>
             <JsonLd schema={schema} />
-            <ProjectCore data={project} />
+            <Core data={project} />
         </>
     );
 }

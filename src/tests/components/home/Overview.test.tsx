@@ -1,6 +1,6 @@
 import { render, screen } from '@testing-library/react';
 import '@testing-library/jest-dom';
-import Overview, { OverviewData } from '@/components/home/Overview';
+import Overview, { OverviewData } from '@/app/(home)/_components/Overview';
 
 const mockData: OverviewData = {
   title: "Start Exploring",
@@ -27,7 +27,7 @@ describe('Overview', () => {
     render(<Overview data={mockData} />);
     expect(screen.getByText('Projects')).toBeInTheDocument();
     expect(screen.getByText(mockData.cardDescriptions.projects)).toBeInTheDocument();
-    
+
     expect(screen.getByText('About')).toBeInTheDocument();
     expect(screen.getByText(mockData.cardDescriptions.about)).toBeInTheDocument();
 
