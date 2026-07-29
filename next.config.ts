@@ -2,20 +2,32 @@ import type { NextConfig } from "next";
 
 const isDev = process.env.NODE_ENV === 'development';
 
-const cspHeader = `
-  default-src 'self';
-  script-src 'self' 'unsafe-inline' ${isDev ? "'unsafe-eval'" : ""} https://www.google.com/recaptcha/ https://www.gstatic.com/recaptcha/;
-  style-src 'self' 'unsafe-inline';
-  img-src 'self' data:;
-  font-src 'self';
-  object-src 'none';
-  base-uri 'self';
-  form-action 'self';
-  frame-ancestors 'none';
-  frame-src 'self' https://www.google.com/recaptcha/ https://recaptcha.google.com/recaptcha/;
-  connect-src 'self' https://www.google.com/recaptcha/;
-  upgrade-insecure-requests;
-`;
+const defaultPolicy: Record<string, string[]> = {
+    'default-src': ["'self'"],
+    'script-src': ["'self'", "'unsafe-inline'", isDev ? "'unsafe-eval'" : ""].filter(Boolean),
+    'style-src': ["'self'", "'unsafe-inline'"],
+    'img-src': ["'self'", "data:"],
+    'font-src': ["'self'"],
+    'object-src': ["'none'"],
+    'base-uri': ["'self'"],
+    'form-action': ["'self'"],
+    'frame-ancestors': ["'none'"],
+    'frame-src': ["'self'"],
+    'connect-src': ["'self'"],
+    'upgrade-insecure-requests': []
+};
+
+const contactPolicy: Record<string, string[]> = {
+    ...defaultPolicy,
+    'script-src': [...defaultPolicy['script-src'], 'https://www.google.com/recaptcha/', 'https://www.gstatic.com/recaptcha/'],
+    'frame-src': [...defaultPolicy['frame-src'], 'https://www.google.com/recaptcha/', 'https://recaptcha.google.com/recaptcha/'],
+    'connect-src': [...defaultPolicy['connect-src'], 'https://www.google.com/recaptcha/']
+};
+
+const stringifyPolicy = (policy: Record<string, string[]>) =>
+    Object.entries(policy)
+        .map(([key, values]) => (values.length > 0 ? `${key} ${values.join(' ')}` : key))
+        .join('; ');
 
 const nextConfig: NextConfig = {
     output: "standalone",
@@ -26,7 +38,16 @@ const nextConfig: NextConfig = {
                 headers: [
                     {
                         key: 'Content-Security-Policy',
-                        value: cspHeader.replace(/\n/g, ''),
+                        value: stringifyPolicy(defaultPolicy),
+                    },
+                ],
+            },
+            {
+                source: "/contact",
+                headers: [
+                    {
+                        key: 'Content-Security-Policy',
+                        value: stringifyPolicy(contactPolicy),
                     },
                 ],
             },
