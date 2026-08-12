@@ -7,7 +7,7 @@ import {
     ContactXIcon,
     ContactGithubIcon,
     ContactGooglePlayIcon
-} from '@/components/contact/ContactIcons';
+} from '@/components/nav/SocialIcons';
 
 // Mock constants
 jest.mock('@/utils/consts/Consts', () => ({

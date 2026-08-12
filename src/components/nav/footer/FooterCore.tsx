@@ -6,7 +6,7 @@ import {
     ContactGooglePlayIcon,
     ContactLinkedinIcon,
     ContactXIcon
-} from "@/components/contact/ContactIcons";
+} from "@/components/nav/SocialIcons";
 import {PeterAraujoLogo} from "@/components/images/PeterAraujoLogo";
 import InteractiveGlowContainer from "@/components/containers/GlowContainer";
 import {HomeRoute} from "@/utils/metadata/Routes";

@@ -22,7 +22,7 @@ import {
     ContactGooglePlayIcon,
     ContactLinkedinIcon,
     ContactXIcon
-} from '@/components/contact/ContactIcons';
+} from '@/components/nav/SocialIcons';
 
 // Types
 

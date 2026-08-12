@@ -7,7 +7,7 @@ import {
     ContactGooglePlayIcon,
     ContactLinkedinIcon,
     ContactXIcon
-} from "@/components/contact/ContactIcons";
+} from "@/components/nav/SocialIcons";
 import { STYLE_HEADING_GRADIENT } from "@/utils/styles/GlobalStyles";
 import renderFormattedText from "@/utils/text/TextRenderer";
 
