@@ -12,8 +12,15 @@ const defaultPolicy: Record<string, string[]> = {
     'base-uri': ["'self'"],
     'form-action': ["'self'"],
     'frame-ancestors': ["'none'"],
-    'frame-src': ["'self'"],
-    'connect-src': ["'self'"],
+    'frame-src': [
+        "'self'",
+        "https://www.google.com/recaptcha/",
+        "https://recaptcha.google.com/recaptcha/"
+    ],
+    'connect-src': [
+        "'self'",
+        "https://www.google.com/recaptcha/"
+    ],
     'upgrade-insecure-requests': []
 };
 
